@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Living ASCII Portrait</title>
+  <meta name="claude:search" content="A black full-screen page where a portrait photo is drawn entirely from text characters. The portrait is revealed from the top down, the characters shimmer continuously, and moving the cursor pushes them aside; clicking replays the reveal. White monospace ASCII art on black, like a generative-art wallpaper or a terminal-style portrait.">
+  <meta name="theme-color" content="#050505">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="wallpaper" aria-label="A portrait drawn entirely from text characters"></canvas>
+  <p class="hint" id="hint">move your cursor &middot; click to replay</p>
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+</body>
+</html>
